@@ -1,0 +1,21 @@
+
+# Environment variables
+.env
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+
+# Generated vector database
+chroma_db/
+
+# Ignore uploaded documents but keep the data folder
+data/*
+!data/.gitkeep
