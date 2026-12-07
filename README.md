@@ -144,6 +144,7 @@ The application will open in your browser.
 
 The objective of this project is to understand and implement Retrieval-Augmented Generation by integrating document processing, text embeddings, semantic search, vector databases and Large Language Models into an interactive document question-answering application.
 This project was developed using Python, LangChain, and ChromaDB.
+I am learning Git and GitHub through practical exercises.
 ## Author
 
 **Kanakanandham**
